@@ -1,0 +1,19 @@
+MUS-1010 — Projet 3
+Fichier de liens à compléter avant le dépôt.
+
+Plateforme de diffusion audio (ex. SoundCloud) :
+[COLLER ICI L'ADRESSE COMPLÈTE]
+
+Plateforme de diffusion audiovisuelle (ex. Vimeo) :
+[COLLER ICI L'ADRESSE COMPLÈTE]
+
+Média social 1 (ex. Instagram) :
+[COLLER ICI L'ADRESSE COMPLÈTE]
+
+Média social 2 (ex. YouTube) :
+[COLLER ICI L'ADRESSE COMPLÈTE]
+
+Page vitrine :
+[COLLER ICI L'ADRESSE COMPLÈTE APRÈS CONFIGURATION DE L'HÉBERGEMENT]
+
+Note : les lecteurs de la page sont des placeholders jusqu'à l'ajout des intégrations audio et vidéo.
