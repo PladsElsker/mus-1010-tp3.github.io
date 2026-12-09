@@ -81,8 +81,8 @@ a { color: inherit; text-decoration: none; }
 }
 .project + .project { padding-top: 45px; }
 .project-visual { position: relative; aspect-ratio: 1.25 / 1; overflow: hidden; }
-.video-embed { aspect-ratio: 16 / 9; background: #202a24; }
-.video-embed video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.project-visual.video-embed { aspect-ratio: auto; overflow: visible; background: #202a24; }
+.video-embed video { display: block; width: 100%; height: auto; object-fit: contain; }
 .catapult-drawing { width: 84%; max-width: 560px; color: #bbd77f; opacity: .8; }
 .catapult-drawing svg { width: 100%; height: auto; display: block; }
 .media-message {
