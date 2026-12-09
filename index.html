@@ -44,26 +44,10 @@
       </div>
 
       <article class="project project-video">
-        <div class="project-visual video-placeholder">
-          <div class="catapult-drawing">
-            <svg viewBox="0 0 600 310">
-              <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M118 239 L472 239 L426 274 L163 274 Z"/>
-                <path d="M203 239 L278 110 L350 239"/>
-                <path d="M280 110 L425 48"/>
-                <path d="M278 110 L277 55" stroke-dasharray="6 8"/>
-                <path d="M420 48 Q442 35 457 51 Q462 69 444 79 L425 71 Z"/>
-                <path d="M278 110 L337 164" stroke-dasharray="5 7"/>
-                <circle cx="278" cy="110" r="10" fill="currentColor"/>
-                <circle cx="447" cy="45" r="13"/>
-                <path d="M157 239 L157 274 M433 239 L433 274" opacity=".45"/>
-              </g>
-            </svg>
-          </div>
-          <div class="media-message">
-            <span class="play-icon">▶</span>
-            <span>Vidéo à intégrer</span>
-          </div>
+        <div class="project-visual video-embed">
+          <video controls preload="metadata" playsinline>
+            <source src="media/catapulte.mp4" type="video/mp4">
+          </video>
         </div>
         <div class="project-info">
           <h3>Une petite catapulte</h3>
@@ -81,9 +65,9 @@
             </div>
           </div>
           <div class="audio-player-placeholder">
-            <span class="audio-play">▶</span>
-            <span>Audio à intégrer</span>
-            <span class="audio-time">1:00</span>
+            <audio controls preload="metadata">
+              <source src="media/etude-sonore.mp3" type="audio/mpeg">
+            </audio>
           </div>
         </div>
         <div class="project-info">
@@ -91,7 +75,6 @@
           <p>Extrait musical d'une minute. Le morceau est volontairement inachevé et s'arrête à la limite de durée demandée pour l'exercice.</p>
         </div>
       </article>
-    </section>
 
     <section class="about section-wrap" id="demarche">
       <h2>À propos<span class="accent-dot">.</span></h2>
@@ -102,7 +85,7 @@
       <a class="contact-email" href="mailto:monadressecourriel@gmail.com">monadressecourriel@gmail.com</a>
       <div class="social-links">
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a href="https://www.youtube.com/@pladselsker8340" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
       </div>
     </section>
   </main>
